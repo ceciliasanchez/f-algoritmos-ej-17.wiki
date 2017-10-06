@@ -19,6 +19,7 @@ En 1996 comenzaron a surgir las primeras versiones de UML para la comunidad de i
 
 ***
 
+UML es un lenguaje para realizar modelos y es independiente de los métodos de análisis y diseño. Existen diferencias importantes entre un método y un lenguaje de modelado. Un método es una manera explícita de estructurar el pensamiento y las acciones de cada individuo. Además, el método le dice al usuario qué hacer, cómo hacerlo, cuándo hacerlo y por qué hacerlo; mientras que el lenguaje de modelado carece de estas instrucciones. Los métodos contienen modelos y esos modelos son utilizados para describir algo y comunicar los resultados del uso del método.
 Es un estándar OMG diseñado para visualizar, especificar, construir y documentar software orientado a objetos.
 El modelado es muy importante en la creación de software para:
 
@@ -28,8 +29,13 @@ El modelado es muy importante en la creación de software para:
 4. Descubrir oportunidades de simplificación y reutilización
 
 Un modelo proporciona los planos de un sistema y puede ser más o menos detallado en función de los elementos que sean importantes en cada momento.
+Un lenguaje de modelado consiste de vistas, diagramas, elementos de modelo,los símbolos utilizados en los modelos y un conjunto de mecanismos generales o reglas que indican cómo utilizar los elementos. Las reglas son sintácticas, semánticas y pragmáticas.
 
 Una característica fundamental de UML es su flexibilidad. UML es capaz de extenderse o mejorarse con nuevas características e independiente de cualquier proceso de A/DOO específico (Análisis y Diseño Orientado a Objetos).
+
+
+
+
 
 
 
