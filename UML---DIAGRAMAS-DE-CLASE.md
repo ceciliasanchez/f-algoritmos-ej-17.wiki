@@ -33,6 +33,31 @@ Un lenguaje de modelado consiste de vistas, diagramas, elementos de modelo,los s
 
 Una característica fundamental de UML es su flexibilidad. UML es capaz de extenderse o mejorarse con nuevas características e independiente de cualquier proceso de A/DOO específico (Análisis y Diseño Orientado a Objetos).
 
+## DIAGRAMAS DE CLASE
+
+***
+
+
+Los Diagramas de clase, capturan la estructura general de un sistema, mostrando cada una de sus clases, e interacciones entre ellas, como: herencias, asociaciones, entre otros.
+
+* ### Clase
+
+La Clase describe un grupo de objetos con estructuras y comportamientos similares.
+
+    * Notación
+
+Se representa con un cuadrado con 3 compartimentos. En el primer compartimento se indica su nombre, en el segundo los atributos (es decir su estructura) y el tercero los métodos (es decir su comportamiento).
+UML nos permite especificar la visibilidad de cada uno de los atributos y métodos; como: públicos(+), protegidos(#) y privados(-).
+
+* ### Asociación
+Es la relación estructural entre las clases,que específica que los objetos de una clase están conectados con los objetos de otra clase.
+
+    * Características
+1. Es bidireccional
+2. Se le asigna un nombre o nombres de rol.
+3. Tiene multiplicidad en cada sentido
+
+
 
 
 
