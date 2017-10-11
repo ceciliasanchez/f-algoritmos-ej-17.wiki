@@ -49,13 +49,8 @@ La Clase describe un grupo de objetos con estructuras y comportamientos similare
 Se representa con un cuadrado con 3 compartimentos. En el primer compartimento se indica su nombre, en el segundo los atributos (es decir su estructura) y el tercero los métodos (es decir su comportamiento).
 UML nos permite especificar la visibilidad de cada uno de los atributos y métodos; como: públicos(+), protegidos(#) y privados(-).
 
-* ### Asociación
-Es la relación estructural entre las clases,que específica que los objetos de una clase están conectados con los objetos de otra clase.
 
-    * Características
-1. Es bidireccional
-2. Se le asigna un nombre o nombres de rol.
-3. Tiene multiplicidad en cada sentido
+
 
 
 
